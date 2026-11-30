@@ -1,6 +1,6 @@
-# Power Automate MCP for Claude Code
+# Power Automate MCP + Power Apps (Claude Code)
 
-Debug, build, manage, and govern Power Automate cloud flows from Claude Code — no portal, no manual `claude mcp add`, no shell-pasted API keys.
+FlowStudio MCP lets your AI agent debug, build, manage and govern Power Automate cloud flows, and build, edit and publish Power Apps canvas apps (preview), without opening the portal.
 
 Ask Claude why a flow failed, build new flows from natural language, audit your tenant, or check run history across environments. This extension connects the [FlowStudio](https://mcp.flowstudio.app) MCP server to [Claude Code](https://www.anthropic.com/claude-code), giving your AI agent direct access to the Power Automate API and — with Pro+ — your tenant-wide governance and monitoring data.
 
@@ -15,7 +15,7 @@ Ask Claude why a flow failed, build new flows from natural language, audit your 
 ## Setup
 
 1. Install this extension. (VS Code will prompt to also install Claude Code — accept.)
-2. Get an API key at [mcp.flowstudio.app](https://mcp.flowstudio.app) — **free for 21 days, up to 100 calls**.
+2. Get an API key at [mcp.flowstudio.app](https://mcp.flowstudio.app). New accounts start on the free Starter plan: 100 calls to use within 21 days.
 3. Run **FlowStudio (Claude): Add Tenant Connection** from the command palette and paste your API key.
 4. Reload the window when prompted. Claude Code will pick up the new MCP server and the 9 bundled skills.
 

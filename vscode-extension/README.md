@@ -1,6 +1,6 @@
-# Power Automate MCP Server
+# Power Automate MCP Server + Power Apps
 
-Debug, build, manage, and govern Power Automate cloud flows with AI — no portal needed.
+FlowStudio MCP lets your AI agent debug, build, manage and govern Power Automate cloud flows, and build, edit and publish Power Apps canvas apps (preview), without opening the portal.
 
 Ask Copilot why a flow failed, build new flows from natural language, audit your tenant, or check run history across environments. This extension connects the [FlowStudio](https://mcp.flowstudio.app) MCP server to GitHub Copilot Chat, giving your AI agent direct access to the Power Automate API and — with Pro+ — your tenant-wide governance and monitoring data.
 
@@ -15,7 +15,7 @@ Ask Copilot why a flow failed, build new flows from natural language, audit your
 ## Setup
 
 1. Install this extension
-2. Get an API key at [mcp.flowstudio.app](https://mcp.flowstudio.app) — **free for 21 days, up to 100 calls**
+2. Get an API key at [mcp.flowstudio.app](https://mcp.flowstudio.app). New accounts start on the free Starter plan: 100 calls to use within 21 days.
 3. When prompted, paste your API key — or use **FlowStudio: Add Tenant Connection** from the command palette
 
 ## Usage
