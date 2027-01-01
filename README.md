@@ -55,7 +55,7 @@ The core difference: **Graph API gives your agent run status. MCP gives your age
 The first three skills use **live** Power Automate API calls. The monitoring and governance
 skills use the **cached store** — a daily snapshot with aggregated stats, remediation hints,
 and governance metadata. Requires an MCP Pro+ subscription for store tools.
-The four `power-apps-canvas-*` skills drive the canvas app tools, which are in preview and
+The four `power-apps-canvas-*` skills drive the canvas app tools, which are
 on for every plan.
 
 Each skill follows the [Agent Skills specification](https://agentskills.io/specification)
@@ -210,7 +210,7 @@ These are from real production investigations, not demos.
 
 - A [FlowStudio](https://mcp.flowstudio.app) MCP subscription (all live tools)
 - For store tools (monitoring, governance): MCP Pro+ (not in Microsoft 365 Copilot)
-- For canvas skills: nothing extra; the canvas tools are in preview and on for every plan
+- For canvas skills: nothing extra; the canvas tools are on for every plan
 - MCP endpoint: `https://mcp.flowstudio.app/mcp`
 - An API key from your dashboard, sent as the `x-api-key` header (`Authorization: Bearer <key>`
   also works), or the Microsoft sign-in at `https://mcp.flowstudio.app/mcp/oauth` in apps that support it
@@ -224,7 +224,7 @@ skills/
   power-automate-build/        build & deploy skill
   power-automate-monitoring/   flow health & tenant inventory skill
   power-automate-governance/   compliance & governance skill
-  power-apps-canvas-mcp/       canvas app ground rules (preview)
+  power-apps-canvas-mcp/       canvas app ground rules
   power-apps-canvas-read/      inspect and diagnose canvas apps
   power-apps-canvas-edit/      build and change canvas apps
   power-apps-canvas-ship/      push and publish canvas changes

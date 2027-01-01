@@ -240,7 +240,7 @@ check `isLive`. Restore the last good version first
 - `add_to_solution` with `app` and `solution` (unique name or id) puts the app
   in a Dataverse solution. An app outside any solution is made
   solution-aware first (`method: "makeSolutionAware"`). It counts toward the
-  person's credits even during the canvas preview.
+  person's credits.
 
 ---
 

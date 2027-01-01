@@ -90,7 +90,7 @@ outages and errors on FlowStudio's side are free.
 
 When a plan runs out of calls, or the free trial ends, those six tools still
 work. Every other call is refused, dry runs included, and the reply says what
-to do next. Canvas tools are free and keep working while they are in preview.
+to do next.
 
 | Meta-tool | When to call |
 |---|---|

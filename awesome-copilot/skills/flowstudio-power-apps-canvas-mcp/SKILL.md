@@ -18,8 +18,8 @@ follows the rules here, and the read, edit and ship skills build on them.
 
 > **Requires:** A [FlowStudio](https://mcp.flowstudio.app) MCP subscription.
 > Connection setup (endpoint, key or sign-in) is the same as for the flow
-> tools: see the `flowstudio-power-automate-mcp` skill. The canvas tools are a preview
-> and on for every plan; see "Cost".
+> tools: see the `flowstudio-power-automate-mcp` skill. The canvas tools are on for every
+> plan; see "Cost".
 
 If the canvas tools are missing or refused, read the message and tell the
 person; do not work around it. Canvas tools are on for every plan, so a
@@ -212,10 +212,7 @@ apart from Studio saves.
 
 ## Cost
 
-The canvas tools are free while they are in preview, except `add_to_solution`,
-which is charged like a flow tool. Every canvas response carries a `preview`
-note saying when the preview ends. After that, canvas calls count toward the
-person's credits. When calls run out the reply starts `Plan limit reached`, `Monthly call
+Canvas calls count toward the person's credits, like flow calls. When calls run out the reply starts `Plan limit reached`, `Monthly call
 allowance reached` (a shared team plan) or `Your free evaluation ended`; tell
 the person and do not retry into it. `score_canvas_app`,
 `list_skills`, `tool_search` and `get_task` are always free.

@@ -35,7 +35,7 @@ Debug, build, and manage Power Automate cloud flows with AI — no portal needed
 | `resolve_live_parameters` | Get an action's dropdown options and list or table columns |
 | `read_live_table` | Read rows from a Dataverse table, SharePoint list, SQL table or Excel table |
 
-The server also offers `tool_search`, `list_skills`, `get_task`, `report_bug`, `grant_flow_studio_access`, and 15 Power Apps canvas tools (preview).
+The server also offers `tool_search`, `list_skills`, `get_task`, `report_bug`, `grant_flow_studio_access`, and 15 Power Apps canvas tools.
 
 ## Links
 

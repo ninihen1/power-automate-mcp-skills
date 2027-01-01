@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ninihen1/flowstudio-mcp",
   "title": "Power Automate MCP Server by FlowStudio",
-  "description": "40+ tools to debug, build and monitor Power Automate flows and Power Apps canvas apps (Preview)",
+  "description": "40+ tools to debug, build and monitor Power Automate flows and Power Apps canvas apps",
   "version": "1.1.0",
   "repository": {
     "url": "https://github.com/ninihen1/power-automate-mcp-skills",
