@@ -1,7 +1,7 @@
 {
   "name": "flowstudio-power-automate",
   "version": "1.0.2",
-  "description": "Debug, build, manage, and govern Power Automate cloud flows via FlowStudio MCP. Nine skills for flow diagnostics, deployment, tenant-wide monitoring, compliance metadata, and canvas app reading, editing, and shipping (canvas tools are in preview).",
+  "description": "Debug, build, manage, and govern Power Automate cloud flows via FlowStudio MCP. Nine skills for flow diagnostics, deployment, tenant-wide monitoring, compliance metadata, and canvas app reading, editing, and shipping.",
   "author": {
     "name": "FlowStudio"
   },

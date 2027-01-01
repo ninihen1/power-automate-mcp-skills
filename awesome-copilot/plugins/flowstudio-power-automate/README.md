@@ -2,7 +2,7 @@
 
 Give your AI agent the same visibility you have in the Power Automate portal. The Graph API only returns top-level run status — agents can't see action inputs, loop iterations, nested failures, or who owns a flow. FlowStudio MCP exposes all of it.
 
-This plugin includes nine skills: connect, debug, build, monitor, and govern Power Automate cloud flows, plus reading, editing, and shipping Power Apps canvas apps (canvas tools are in preview).
+This plugin includes nine skills: connect, debug, build, monitor, and govern Power Automate cloud flows, plus reading, editing, and shipping Power Apps canvas apps.
 
 Requires a [FlowStudio MCP](https://mcp.flowstudio.app) subscription.
 
@@ -40,7 +40,7 @@ copilot plugin install flowstudio-power-automate@awesome-copilot
 | `flowstudio-power-apps-canvas-edit`    | Build and change canvas apps: screens, controls, Power Fx, galleries, data sources. |
 | `flowstudio-power-apps-canvas-ship`    | Push and publish canvas changes, recover from refused pushes, work alongside Power Apps Studio. |
 
-The first three skills call the live Power Automate API. The monitoring and governance skills read from a cached daily snapshot with aggregated stats and governance metadata. The four canvas skills use the Power Apps canvas tools, which are in preview and on for every plan.
+The first three skills call the live Power Automate API. The monitoring and governance skills read from a cached daily snapshot with aggregated stats and governance metadata. The four canvas skills use the Power Apps canvas tools, which are on for every plan.
 
 ## Prerequisites
 

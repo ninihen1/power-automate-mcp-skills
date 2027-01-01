@@ -1,7 +1,7 @@
 {
   "name": "flowstudio-mcp",
   "displayName": "Power Automate MCP Server + Power Apps",
-  "description": "FlowStudio MCP lets your AI agent debug, build, manage and govern Power Automate cloud flows, and build, edit and publish Power Apps canvas apps (preview), without opening the portal. Ask Copilot why a flow failed, build new flows, audit your tenant, or check run history.",
+  "description": "FlowStudio MCP lets your AI agent debug, build, manage and govern Power Automate cloud flows, and build, edit and publish Power Apps canvas apps, without opening the portal. Ask Copilot why a flow failed, build new flows, audit your tenant, or check run history.",
   "version": "0.6.5",
   "publisher": "FlowStudio",
   "license": "MIT",

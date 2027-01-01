@@ -1,6 +1,6 @@
 # Power Automate MCP Server + Power Apps
 
-FlowStudio MCP lets your AI agent debug, build, manage and govern Power Automate cloud flows, and build, edit and publish Power Apps canvas apps (preview), without opening the portal.
+FlowStudio MCP lets your AI agent debug, build, manage and govern Power Automate cloud flows, and build, edit and publish Power Apps canvas apps, without opening the portal.
 
 Ask Copilot why a flow failed, build new flows from natural language, audit your tenant, or check run history across environments. This extension connects the [FlowStudio](https://mcp.flowstudio.app) MCP server to GitHub Copilot Chat, giving your AI agent direct access to the Power Automate API and — with Pro+ — your tenant-wide governance and monitoring data.
 
@@ -32,7 +32,7 @@ In GitHub Copilot Chat, ask questions like:
 | Capability                                          | Starter / Pro | Pro+ |
 | --------------------------------------------------- | ------------- | ---- |
 | Live tools — read, debug, build, deploy flows       | ✅             | ✅    |
-| Canvas app tools (preview)                          | ✅             | ✅    |
+| Canvas app tools                                    | ✅             | ✅    |
 | Store tools — cached governance, monitoring, audit  | ❌             | ✅    |
 | Governance metadata (tags, owners, business impact) | ❌             | ✅    |
 | Maker & Power Apps inventory                        | ❌             | ✅    |
@@ -50,12 +50,12 @@ This extension bundles all nine FlowStudio skills. Copilot loads them automatica
 | `power-automate-build`      | Build and deploy new flows from natural language                       | Any plan |
 | `power-automate-monitoring` | Tenant-wide flow health, failure rates, maker inventory                | **Pro+** |
 | `power-automate-governance` | Classify, tag, audit, and manage flow compliance metadata              | **Pro+** |
-| `power-apps-canvas-mcp`     | Canvas tool ground rules — sessions, draft vs live, timeouts           | Preview  |
-| `power-apps-canvas-read`    | Inspect, audit, and diff canvas apps                                   | Preview  |
-| `power-apps-canvas-edit`    | Build and change screens, controls, formulas, data sources             | Preview  |
-| `power-apps-canvas-ship`    | Push and publish canvas changes safely                                 | Preview  |
+| `power-apps-canvas-mcp`     | Canvas tool ground rules — sessions, draft vs live, timeouts           | Any plan |
+| `power-apps-canvas-read`    | Inspect, audit, and diff canvas apps                                   | Any plan |
+| `power-apps-canvas-edit`    | Build and change screens, controls, formulas, data sources             | Any plan |
+| `power-apps-canvas-ship`    | Push and publish canvas changes safely                                 | Any plan |
 
-The Preview skills use the Power Apps canvas tools, which are in preview and on for every plan.
+The canvas skills use the Power Apps canvas tools, which are on for every plan.
 
 The Pro+ skills only call tools your subscription allows. If your tier doesn't include them, Copilot will tell you and suggest upgrading.
 
@@ -109,7 +109,7 @@ Real-time calls to the Power Automate API:
 | `resolve_live_parameters`          | Get an action's dropdown options and list or table columns                         |
 | `read_live_table`                  | Read rows from a Dataverse table, SharePoint list, SQL table or Excel table        |
 
-The server also offers `tool_search`, `list_skills`, `get_task`, `report_bug`, `grant_flow_studio_access`, and 15 Power Apps canvas tools (preview).
+The server also offers `tool_search`, `list_skills`, `get_task`, `report_bug`, `grant_flow_studio_access`, and 15 Power Apps canvas tools.
 
 ### Store tools (Pro+ only)
 
